@@ -1,0 +1,13 @@
+# AgentHub Docker Compose
+# Day 1: 仅占位，第 51 天起逐步填充服务
+# 用法（Day 51 之前无需执行）: docker compose up -d
+
+version: "3.9"
+
+services:
+  # Day 51 将添加 vLLM、后端、前端等服务
+  placeholder:
+    image: alpine:3.19
+    command: ["echo", "AgentHub Docker stack will be configured from Day 51"]
+    profiles:
+      - disabled
