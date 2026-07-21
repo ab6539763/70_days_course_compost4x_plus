@@ -1,0 +1,5 @@
+# AgentHub 课程全局依赖
+# 版本锁定，避免讲师环境漂移
+# Day 1 仅占位 python-dotenv，Day 2 起实际使用
+
+python-dotenv==1.0.1
