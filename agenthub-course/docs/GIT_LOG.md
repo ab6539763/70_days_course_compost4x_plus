@@ -2,6 +2,25 @@
 
 ---
 
+## Day 3（2026-07-23）
+
+### 分支
+
+`feature/day03-fstring-operators` / `cursor/day03-fstring-operators-49e0`
+
+### Commit
+
+`feat(day03): f-string、运算符与产线日报 v0.0.3`
+
+### MR
+
+`feat(day03): Day 3 - f-string 与运算符`
+
+**张工**：比较结果预埋 if，text_format 可复用。Approve ✅  
+**陈强**：日报字段满足车间 KPI。Approve ✅
+
+---
+
 ## Day 2（2026-07-22）
 
 ### 分支

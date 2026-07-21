@@ -49,7 +49,7 @@ def get_employee_data() -> dict:
     print("")
 
     name = safe_input("  请输入姓名：", "新员工")
-    department = safe_input("  请输入部门（默认 " + default_dept + "）：", default_dept)
+    department = safe_input(f"  请输入部门（默认 {default_dept}）：", default_dept)
     employee_id = safe_input("  请输入工号：", "HY-2026-NEW")
     onboard_date = safe_input("  请输入入职日期（YYYY-MM-DD）：", "2026-07-22")
 
@@ -64,16 +64,17 @@ def get_employee_data() -> dict:
 
 
 def print_welcome_card(data: dict) -> None:
-    """根据员工数据打印入职欢迎卡。"""
+    """根据员工数据打印入职欢迎卡（Day 3 改用 f-string）。"""
+    company = data["company"]
     print("")
     print("╔════════════════════════════════════╗")
-    print("║      " + data["company"] + " · 入职欢迎卡      ║")
+    print(f"║      {company} · 入职欢迎卡      ║")
     print("╠════════════════════════════════════╣")
-    print("║  姓名：" + data["name"])
-    print("║  部门：" + data["department"])
-    print("║  工号：" + data["employee_id"])
-    print("║  入职日期：" + data["onboard_date"])
-    print("║  数据来源：" + data["source"])
+    print(f"║  姓名：{data['name']}")
+    print(f"║  部门：{data['department']}")
+    print(f"║  工号：{data['employee_id']}")
+    print(f"║  入职日期：{data['onboard_date']}")
+    print(f"║  数据来源：{data['source']}")
     print("╠════════════════════════════════════╣")
     print("║  欢迎加入宏远，期待与你共创 AgentHub！ ║")
     print("╚════════════════════════════════════╝")
@@ -82,7 +83,7 @@ def print_welcome_card(data: dict) -> None:
 def main() -> None:
     """程序主入口。"""
     print("==================================================")
-    print("  AgentHub 员工入职登记 v0.0.2-day02")
+    print("  AgentHub 员工入职登记 v0.0.3-day03")
     print("==================================================")
 
     data = get_employee_data()

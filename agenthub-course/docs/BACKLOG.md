@@ -77,15 +77,26 @@
 | T-002-04 employee_onboard.py | Done | Mock + 交互入职 |
 | T-002-05 verify_day02.sh | Done | 全链路 8 项检查 |
 
-### Story S-003: f-string 与运算符（Day 3 预告）
+### Story S-003: f-string 与产线日报
 
 | 字段 | 值 |
 |---|---|
 | Story 编号 | S-003 |
+| 标题 | f-string、运算符与产线日报 v0.0.3 |
+| 故事点 | 5 |
+| 状态 | Done |
+| 验收标准 | verify_day03.sh 10/10 |
+
+### Story S-004: if 分支（Day 4 预告）
+
+| 字段 | 值 |
+|---|---|
+| Story 编号 | S-004 |
 | 状态 | To Do |
-| 迭代 | Sprint 1 |
 
 ---
+
+> 最后更新：Day 3
 
 > 最后更新：Day 2
 

@@ -2,16 +2,13 @@
 
 企业项目驱动式课程仓库，同步构建 **AgentHub** 企业级 Agent 平台。
 
-## 快速开始（Day 2）
+## 快速开始（Day 3）
 
 ```bash
 cd agenthub-course
-python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env               # 首次需要
-python3 agenthub/scripts/employee_onboard.py
-bash tools/verify_day02.sh         # 全链路验证
+source .venv/bin/activate
+python3 agenthub/scripts/production_report.py
+bash tools/verify_day03.sh
 ```
 
 ## 目录结构
@@ -23,7 +20,7 @@ bash tools/verify_day02.sh         # 全链路验证
 
 ## 进度
 
-见 [PROGRESS.md](agenthub-course/PROGRESS.md)（当前：**Day 2 / 70 完成**）
+见 [PROGRESS.md](agenthub-course/PROGRESS.md)（当前：**Day 3 / 70 完成**）
 
 ## 甲方背景
 
