@@ -2,6 +2,33 @@
 
 ---
 
+## Day 2（2026-07-22）
+
+### 分支
+
+```
+feature/day02-variables-env
+```
+
+（仓库实际分支：`cursor/day02-variables-env-49e0`）
+
+### Commit
+
+```
+feat(day02): 变量类型、.env 配置与员工入职脚本 v0.0.2
+```
+
+### MR 标题
+
+`feat(day02): Day 2 - 变量、类型与 .env 配置`
+
+### 评审意见
+
+**张工**：env_loader 与 MOCK_MODE 符合 ADR-003；sys.path 引导为 Day 2 过渡方案。Approve ✅  
+**刘芳**：入职脚本 Mock/交互双模式满足培训与现场录入。Approve ✅
+
+---
+
 ## Day 1（2026-07-21）
 
 ### 分支

@@ -1,67 +1,54 @@
 # 课程知识点索引 (Glossary)
 
-> 按天记录已教授知识点，供后续课程引用，避免重复教学或超纲。  
-> 最后更新：Day 1
+> 按天记录已教授知识点。  
+> 最后更新：Day 2
 
 ---
 
-## Day 1：走进 Python 世界 —— 宏远项目启动
+## Day 1（略，见上文 G001-G021）
+
+---
+
+## Day 2：变量、类型与 .env 配置
 
 ### 概念
 
 | 编号 | 知识点 | 一句话解释 | 首次出现 |
 |---|---|---|---|
-| G001 | 程序 | 写给计算机逐步执行的指令集合 | Day 1 |
-| G002 | Python 解释器 | 逐行读取并执行 `.py` 文件的工具 | Day 1 |
-| G003 | 源代码文件 | 以 `.py` 结尾的文本文件 | Day 1 |
-| G004 | `print()` 函数 | 在终端输出信息 | Day 1 |
-| G005 | 字符串字面量 | 用引号包裹的文本，如 `"你好"` | Day 1 |
-| G006 | 单引号与双引号 | 两种等价字符串定界符 | Day 1 |
-| G007 | 三引号字符串 | `"""..."""` 多行字符串 | Day 1 |
-| G008 | 注释 | `#` 开头，解释器忽略的行 | Day 1 |
-| G009 | 转义字符 | `\n` 换行、`\t` 制表符 | Day 1 |
-| G010 | f-string（预告） | `f"..."` 格式化字符串，Day 3 正式讲解 | Day 1 仅提及 |
-| G011 | 终端 / 命令行 | 输入命令与查看程序输出的界面 | Day 1 |
-| G012 | 工作目录 | 终端当前所在文件夹路径 | Day 1 |
-| G013 | 相对路径 | 相对于当前目录的文件路径 | Day 1 |
-| G014 | 项目脚手架 | 项目启动时创建的目录与占位文件 | Day 1 |
-| G015 | AgentHub | 本课程企业级 Agent 平台项目代号 | Day 1 |
-| G016 | 宏远制造集团 | 课程虚构甲方，制造业 8000 人 | Day 1 |
-| G017 | 变量（简单赋值） | `name = "值"` 给名字贴标签存数据 | Day 1 下午 |
-| G018 | 字符串拼接 | 用 `+` 连接多段文本 | Day 1 下午 |
-| G019 | `str()` 函数 | 把数字转成字符串以便拼接 | Day 1 下午 |
-| G020 | `def` / `main()` | 函数定义与程序入口（照抄使用） | Day 1 照抄 |
-| G021 | `if __name__ == "__main__"` | 直接运行脚本时执行 main | Day 1 照抄 |
+| G022 | 虚拟环境 venv | 隔离项目依赖的独立 Python 环境 | Day 2 |
+| G023 | pip | Python 包安装工具 | Day 2 |
+| G024 | requirements.txt | 锁定依赖及版本的清单文件 | Day 2 |
+| G025 | int 整数 | 无小数点的数字 | Day 2 |
+| G026 | float 浮点数 | 带小数点的数字 | Day 2 |
+| G027 | bool 布尔 | True / False | Day 2 |
+| G028 | type() | 查看变量类型 | Day 2 |
+| G029 | int() / float() / str() / bool() | 显式类型转换 | Day 2 |
+| G030 | input() | 从键盘读取字符串 | Day 2 |
+| G031 | safe_input() | 支持管道/默认值的输入封装 | Day 2 |
+| G032 | .env 文件 | 存放环境变量配置的文本文件 | Day 2 |
+| G033 | python-dotenv | 读取 .env 的第三方库 | Day 2 |
+| G034 | MOCK_MODE | Mock 降级开关环境变量 | Day 2 |
+| G035 | os.getenv | 读取环境变量（标准库） | Day 2 |
+| G036 | pathlib.Path | 面向对象的路径操作 | Day 2 |
+| G037 | sys.path | Python 模块搜索路径列表 | Day 2 |
+| G038 | sys.stdin.isatty() | 判断是否为交互终端 | Day 2 |
+| G039 | dict 字典（预告） | 键值对容器，Day 2 照抄使用 | Day 2 照抄 |
+| G040 | 数据与展示分离 | 先组装 dict 再 print | Day 2 |
 
-### 语法清单
-
-```python
-# 单行注释
-print("文本")
-print('文本')
-print("""多行
-文本""")
-print("第一行\n第二行")
-```
-
-### 命令清单
+### 命令清单（新增）
 
 | 命令 | 作用 |
 |---|---|
-| `python3 --version` | 查看 Python 版本 |
-| `python3 文件名.py` | 运行脚本 |
-| `cd 目录名` | 切换工作目录 |
-| `pwd` | 显示当前路径（Linux/macOS） |
-| `ls` | 列出文件（Linux/macOS） |
-| `mkdir -p 路径` | 创建目录 |
+| `python3 -m venv .venv` | 创建虚拟环境 |
+| `source .venv/bin/activate` | 激活虚拟环境（Linux/macOS） |
+| `pip install -r requirements.txt` | 安装依赖 |
+| `cp .env.example .env` | 复制环境变量模板 |
+| `bash tools/verify_day02.sh` | Day 2 全链路验证 |
 
 ### 未教授（后续天引入）
 
-- 数据类型深入（int/float/bool）（Day 2）
-- `input()` 用户输入（Day 2）
-- 条件语句 `if`（Day 4）
-- 循环 `for` / `while`（Day 5-6）
-- 函数 `def`（Day 7）
-- 列表与字典（Day 8-9）
-- 文件读写（Day 10）
-- pip 与第三方库实战（Day 2 讲解 dotenv）
+- f-string（Day 3）
+- 条件语句 if（Day 4）
+- 循环 for/while（Day 5-6）
+- 函数 def 深入（Day 7）
+- 列表与字典深入（Day 8-9）

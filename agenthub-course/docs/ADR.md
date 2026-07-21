@@ -56,3 +56,15 @@
 - **决策**: Day 1 所有可执行代码仅使用 Python 标准库（`sys`、`os` 等基础模块亦暂不引入，仅用 `print` 与内置字符串）。
 - **理由**: 避免超纲；确保 `python script.py` 即可运行。
 - **后果**: `.env` 与 `python-dotenv` 在第 2 天环境搭建课再引入。
+
+---
+
+## ADR-006: Day 2 脚本 sys.path 引导
+
+- **日期**: 2026-07-22
+- **状态**: 已采纳
+- **背景**: Day 2 需 import `agenthub.common`，但尚未讲解 `pip install -e .` 与包发布。
+- **决策**: 平台脚本顶部用 `Path(__file__).parents[2]` 将项目根插入 `sys.path`，再 import `agenthub.*`。
+- **理由**: 零基础讲师复制粘贴即可运行，无需理解 setuptools。
+- **后果**: Day 23 引入 FastAPI 后改为标准可安装包布局，废弃此引导方式。
+

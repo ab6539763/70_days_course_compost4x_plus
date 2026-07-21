@@ -56,15 +56,38 @@
 
 ---
 
-### Story S-002: Python 变量与输入输出（Day 2 预告）
+### Story S-002: Python 变量与输入输出
 
 | 字段 | 值 |
 |---|---|
 | Story 编号 | S-002 |
+| 标题 | 变量、类型、.env 与员工入职 v0.0.2 |
+| 故事点 | 5 |
+| 迭代 | Sprint 1 |
+| 状态 | Done |
+| 验收标准 | venv 可用；env_loader 可用；verify_day02.sh 8/8 通过 |
+
+#### Task T-002-01 ~ T-002-05
+
+| Task | 状态 | 描述 |
+|---|---|---|
+| T-002-01 虚拟环境与 pip | Done | .venv + python-dotenv |
+| T-002-02 env_loader.py | Done | get_env / is_mock_mode |
+| T-002-03 show_config.py | Done | 配置查看 |
+| T-002-04 employee_onboard.py | Done | Mock + 交互入职 |
+| T-002-05 verify_day02.sh | Done | 全链路 8 项检查 |
+
+### Story S-003: f-string 与运算符（Day 3 预告）
+
+| 字段 | 值 |
+|---|---|
+| Story 编号 | S-003 |
 | 状态 | To Do |
 | 迭代 | Sprint 1 |
 
 ---
+
+> 最后更新：Day 2
 
 ## Epic E-002: Web 对话平台（第 15-24 天）
 
